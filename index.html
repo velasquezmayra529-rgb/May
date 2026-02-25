@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portafolio Profesional - Informática Industrial</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+:root{
+    --primary:#0f2027;
+    --secondary:#203a43;
+    --accent:#2c5364;
+    --light:#f4f7fb;
+}
+
+body{
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background:var(--light);
+}
+
+header{
+    background:linear-gradient(135deg,var(--primary),var(--secondary),var(--accent));
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+.profile-img{
+    width:150px;height:150px;border-radius:50%;
+    border:4px solid white;object-fit:cover;margin-bottom:15px;
+}
+
+header h1{margin:10px 0}
+
+.btn{
+    display:inline-block;margin-top:15px;padding:10px 20px;
+    background:white;color:#203a43;border-radius:25px;
+    text-decoration:none;font-weight:600;
+}
+
+nav{
+    background:#16222a;
+    display:flex;justify-content:center;flex-wrap:wrap;
+    position:sticky;top:0;
+}
+
+nav a{color:white;padding:15px;text-decoration:none}
+nav a:hover{background:#2c5364}
+
+.container{max-width:1100px;margin:auto;padding:20px}
+
+section{
+    background:white;margin-bottom:25px;padding:25px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+h2{color:var(--secondary)}
+
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+
+.card{
+    padding:15px;
+    background:#f9fbfd;
+    border-radius:10px;
+    margin-bottom:10px;
+    display:flex;
+    gap:10px;
+    align-items:flex-start;
+}
+
+.card i{
+    font-size:20px;
+    color:var(--accent);
+    margin-top:5px;
+}
+
+.skills span{
+    display:inline-block;background:var(--accent);color:white;
+    padding:8px 14px;margin:5px;border-radius:20px;
+}
+
+.progress{background:#ddd;border-radius:20px;overflow:hidden;margin:8px 0}
+.progress div{height:10px;background:var(--accent)}
+
+.project{
+    padding:15px;border-radius:10px;background:#f4f7fb;
+    margin-bottom:15px;
+    position:relative;
+}
+
+.project::before{
+    content:'';
+    position:absolute;
+    width:60px;height:60px;
+    background:rgba(44,83,100,0.1);
+    border-radius:50%;
+    top:-10px;right:-10px;
+}
+
+.project i{
+    font-size:25px;
+    color:var(--accent);
+    margin-bottom:10px;
+}
+
+footer{
+    text-align:center;padding:20px;background:#0f2027;color:white
+}
+
+@media(max-width:768px){
+    .grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<img src="img/FOTO_MAYRA.png" class="profile-img">
+<h1>MAYRA DALAY VELASQUEZ ANTONIO</h1>
+<p>Informática Industrial</p>
+<a href="#contacto" class="btn">Contáctame</a>
+</header>
+
+<nav>
+<a href="#perfil">Perfil</a>
+<a href="#experiencia">Experiencia</a>
+<a href="#habilidades">Habilidades</a>
+<a href="#proyectos">Proyectos</a>
+<a href="#contacto">Contacto</a>
+</nav>
+
+<div class="container">
+
+<section id="perfil">
+<h2><i class="fa-solid fa-user"></i> Perfil Profesional</h2>
+<p>
+Estudiante de Informática Industrial con interés en el desarrollo tecnológico y la implementación de soluciones digitales orientadas a la optimización de procesos. Actualmente en proceso de formación académica, fortaleciendo conocimientos en programación, desarrollo web y herramientas informáticas.
+
+Busco desarrollarme profesionalmente en el área tecnológica, adquiriendo experiencia práctica y aportando valor mediante el uso de soluciones innovadoras.
+</p>
+</section>
+
+<div class="grid">
+<section id="experiencia">
+<h2><i class="fa-solid fa-lightbulb"></i> Áreas de interés</h2>
+
+<div class="card"><i class="fa-solid fa-code"></i><div><strong>Desarrollo web</strong><p>Crear y diseñar sitios web y aplicaciones enfocadas en la experiencia del usuario.</p></div></div>
+
+<div class="card"><i class="fa-solid fa-laptop-code"></i><div><strong>Programación</strong><p>Desarrollar software y aplicaciones para resolver problemas específicos.</p></div></div>
+
+<div class="card"><i class="fa-solid fa-gears"></i><div><strong>Automatización</strong><p>Optimizar procesos mediante tecnología, reduciendo errores.</p></div></div>
+
+<div class="card"><i class="fa-solid fa-database"></i><div><strong>Sistemas informáticos</strong><p>Gestionar sistemas y garantizar su rendimiento.</p></div></div>
+
+</section>
+
+<section>
+<h2><i class="fa-solid fa-graduation-cap"></i> Educación</h2>
+
+<div class="card"><i class="fa-solid fa-school"></i><div><strong>Informática Industrial</strong><br>Escuela Industrial Superior "Pedro Domingo Murillo"</div></div>
+
+<div class="card"><i class="fa-solid fa-language"></i><div><strong>Idioma Inglés</strong><br>Escuela de idiomas del ejército</div></div>
+
+<div class="card"><i class="fa-solid fa-pills"></i><div><strong>Auxiliar de farmacia</strong><br>Cooperativa Universitaria Boliviana</div></div>
+
+</section>
+</div>
+
+<section id="habilidades">
+<h2><i class="fa-solid fa-screwdriver-wrench"></i> Habilidades Técnicas</h2>
+
+<div class="skills">
+<span>HTML</span>
+<span>CSS</span>
+<span>Herramientas Informáticas</span>
+<span>Tecnologías Digitales</span>
+<span>SQL</span>
+</div>
+
+<h3>Nivel de Competencia</h3>
+<p>HTML</p>
+<div class="progress"><div style="width:50%"></div></div>
+<p>CSS</p>
+<div class="progress"><div style="width:55%"></div></div>
+<p>Tecnologías Digitales</p>
+<div class="progress"><div style="width:80%"></div></div>
+</section>
+
+<section id="proyectos">
+<h2><i class="fa-solid fa-diagram-project"></i> Proyectos</h2>
+
+<div class="project">
+<i class="fa-solid fa-building"></i>
+<strong>Edificio Inteligente con IoT</strong>
+<p>Sistema automatizado que utiliza sensores para monitorear temperatura, iluminación y presencia. Permite optimizar el consumo energético mediante análisis de datos y control automático de los sistemas.</p>
+</div>
+
+<div class="project">
+<i class="fa-solid fa-seedling"></i>
+<strong>Sistema de Riego Inteligente</strong>
+<p>Sistema basado en sensores de humedad que activa el riego automáticamente, mejorando el uso del agua y permitiendo monitoreo remoto.</p>
+</div>
+
+</section>
+
+<section id="contacto">
+<h2><i class="fa-solid fa-envelope"></i> Contacto</h2>
+<p><i class="fa-solid fa-envelope"></i> velasquezmayra529@gmail.com</p>
+<p><i class="fa-solid fa-phone"></i> +591 64068647</p>
+<p><i class="fa-solid fa-location-dot"></i> La Paz, Bolivia</p>
+<p><i class="fa-brands fa-linkedin"></i> linkedin.com/in/may</p>
+</section>
+
+</div>
+
+<footer>
+<p>© 2026 - Portafolio Profesional</p>
+</footer>
+
+</body>
+</html>
